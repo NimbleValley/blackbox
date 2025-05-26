@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera Streams</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Stream preview:</h1>
+    <img src="http://192.168.1.240:8080/?action=stream" alt="" id="stream-preview">
+
+    <div id="control-panel">
+        <h2>--Control Panel--</h2>
+        <button onclick="fetch('/start');" id="start-button">Start Recording</button>
+        <button onclick="fetch('/stop')" id="stop-button">Stop Recording</button>
+    </div>
+
+    <div id="recordings-container"></div>
+
+    <script src="./js/video-indexer.js" type="module"></script>
+    <script src="./js/control-panel-ui.js" type="module"></script>
+</body>
+
+</html>
